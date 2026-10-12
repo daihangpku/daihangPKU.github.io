@@ -36,7 +36,7 @@ section { margin-bottom: 42px; scroll-margin-top: 24px; }
 .paper-links { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; }
 .github-stars { display: inline-flex; align-items: center; min-height: 24px; }
 .github-stars img { height: 20px; width: auto; }
-.facts { display: grid; grid-template-columns: 100px minmax(0, 1fr); gap: 6px 18px; margin: 0; }
+.facts { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 6px 18px; margin: 0; }
 dt { color: var(--muted); } dd { margin: 0; overflow-wrap: anywhere; }
 .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; }
 label { display: block; font-size: 14px; margin-bottom: 5px; }

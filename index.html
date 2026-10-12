@@ -47,7 +47,9 @@
   <div>
     <h1>Hang Dai <span class="chinese-name">戴航</span></h1>
     <p>I am an undergraduate student majoring in Information and Computing Science at <a href="https://www.pku.edu.cn/">Peking University</a>, with expected graduation in June 2027.</p>
-    <p>My research focuses on <strong>embodied AI and 3D computer vision</strong>, with interests in robotics and multimodal learning. I am passionate about bridging theoretical advances with practical applications.</p>
+    <p>I want robots to learn from 4D worlds that are <strong>physically correct, not just visually realistic</strong>. A scene can look convincing while its objects float without support, pass through each other, or move with the wrong dynamics, and a robot trained in such a world learns the wrong lessons. I therefore treat geometry, articulation, and dynamics as first-class targets whenever I reconstruct or generate the world.</p>
+    <p>My work builds such worlds from two sources. <strong>From the real world</strong>, I reconstruct simulation-ready articulated objects from a single free-moving monocular RGB-D video (<a href="FreeArtGS.html">FreeArtGS</a>, CVPR 2026), and build physics-aware digital twins whose visual and dynamic alignment enables zero-shot real-to-sim-to-real transfer of manipulation policies (<a href="TwinAligner.html">TwinAligner</a>). <strong>From imagination</strong>, I build agentic systems that generate minute-long 4D scenes, spanning humanoid robots, characters, and physical mechanisms, by planning a 3D storyboard of verified key poses and authoring motion between them, with substantially fewer physical violations than frontier coding agents (DyCraft).</p>
+    <p>Going forward, I aim to make reconstructed and generated worlds a scalable source of training data, simulation environments, and evaluation for robot learning.</p>
     <p>I strive to balance rigorous academic coursework, engaging research projects, and meaningful social work. Always eager to learn and collaborate, I welcome discussions on innovative technologies and interdisciplinary initiatives.</p>
     <nav class="profile-links" aria-label="Profile links"><a href="mailto:daihang@stu.pku.edu.cn">Email</a><a href="https://github.com/daihangpku">GitHub</a><a href="https://www.facebook.com/profile.php?id=61554043321807">Facebook</a></nav>
   </div>
@@ -59,6 +61,14 @@
 </section>
 <section id="portfolio">
   <h2>Publications</h2>
+<article class="paper">
+  <span class="paper-image"><img src="images/portfolio/DyCraft/teaser.jpg" alt="DyCraft research overview" loading="lazy"></span>
+  <div><h3>DyCraft: An Agentic System for Long-Horizon 4D Scene Generation</h3>
+    <p class="authors"><strong>Hang Dai*</strong> (co-first author), et al.</p>
+    <p class="venue">Under Review</p>
+    <p class="summary">An agentic system that generates minute-long, physically plausible 4D scenes from text by planning a 3D storyboard of verified key poses and authoring motion between them.</p>
+  </div>
+</article>
 <article class="paper">
   <a class="paper-image" href="FreeArtGS.html"><img src="images/portfolio/FreeArtGS/teaser.png" alt="FreeArtGS research overview" loading="lazy"></a>
   <div><h3><a href="FreeArtGS.html">FreeArtGS: Articulated Gaussian Splatting Under Free-moving Scenario</a></h3>
@@ -93,13 +103,16 @@ Yujie Zhao, Mingju Gao, Jinghang Wu, Hao Tang and Hao Dong</p>
   <h2>Academic Service</h2>
   <p><strong>Reviewer:</strong> IEEE Robotics and Automation Letters (RA-L)</p>
 </section>
+<section id="honors">
+  <h2>Honors &amp; Awards</h2>
+  <ul class="dated-list"><li><time class="date">2025–2026</time><span>Zhang Naixin Scholarship, Peking University</span></li><li><time class="date">2023–2024</time><span>Huatai Securities Scholarship, Peking University</span></li><li><time class="date">2023–2024</time><span>Merit Student Award, Peking University</span></li></ul>
+</section>
 <section id="skills">
   <h2>Skills &amp; Languages</h2>
   <dl class="facts">
-    <dt>Programming</dt><dd>Python, C++</dd>
-    <dt>3D vision</dt><dd>3D reconstruction with 3D Gaussian Splatting and NeRF</dd>
-    <dt>Robotics</dt><dd>Genesis, Isaac Sim, Franka; simulation and real robot experience</dd>
-    <dt>Learning</dt><dd>Imitation learning and policy training</dd>
+    <dt>3D vision</dt><dd>3D Gaussian Splatting, NeRF, articulated object reconstruction</dd>
+    <dt>Agentic systems</dt><dd>Harness and tool design for coding agents; plan–build–verify loops</dd>
+    <dt>Robotics</dt><dd>Genesis, Isaac Sim; Franka real-robot experiments; imitation learning and policy training</dd>
     <dt>Languages</dt><dd>Mandarin (native); English (TOEFL 5.5/6.0, 110/120)</dd>
   </dl>
 </section>
