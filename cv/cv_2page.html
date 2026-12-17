@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hang Dai — CV</title>
+<!-- Two-page CV. Rebuild with:
+  "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --no-pdf-header-footer --print-to-pdf=cv/Hang_Dai_CV_2page.pdf cv/cv_2page.html
+-->
+<style>
+  @page { size: Letter; margin: 0.5in 0.6in; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 10.25pt/1.33 Charter, "Bitstream Charter", Georgia, serif; color: #1a1a1a; }
+  h1, h2, .tagline, .contact, .when { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+  a { color: #1f4e8c; text-decoration: none; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 1.5px solid #1f4e8c; padding-bottom: 8px; }
+  h1 { margin: 0; font-size: 24pt; font-weight: 600; letter-spacing: 0.2px; }
+  h1 .zh { font-size: 16pt; font-weight: 400; color: #555; margin-left: 7px; }
+  .tagline { margin: 4px 0 0; color: #444; font-size: 10pt; }
+  .contact { text-align: right; font-size: 9.75pt; line-height: 1.55; }
+  h2 { font-size: 11pt; text-transform: uppercase; letter-spacing: 1px; color: #1f4e8c; margin: 11px 0 5px; padding-bottom: 2px; border-bottom: 0.5px solid #c8d3e3; break-after: avoid; }
+  p { margin: 0 0 5px; }
+  .row { display: grid; grid-template-columns: 1fr auto; column-gap: 12px; margin-bottom: 9px; break-inside: avoid; }
+  .row .when { color: #555; white-space: nowrap; font-size: 9.5pt; }
+  .row .title { font-weight: 600; }
+  .row .sub { grid-column: 1 / -1; color: #333; }
+  .row .role { grid-column: 1 / -1; font-style: italic; color: #333; }
+  ul { margin: 3px 0 0; padding-left: 17px; grid-column: 1 / -1; }
+  li { margin: 0 0 2px; }
+  li li { break-inside: avoid; }
+  .proj { break-after: avoid; }
+  .exp { display: block; break-inside: auto; }
+  .exp .head { display: flex; justify-content: space-between; column-gap: 12px; break-after: avoid; }
+  .exp .role { display: block; break-after: avoid; }
+  li ul { margin-top: 1px; }
+  .proj { font-weight: 600; }
+  .pub { margin-bottom: 9px; break-inside: avoid; }
+  .pub .t { font-weight: 600; }
+  .pub .venue { font-style: italic; }
+  .pub .links { font-size: 9.75pt; }
+  .note { font-size: 9pt; color: #555; }
+  .honors .row { margin-bottom: 3px; }
+  dl { display: grid; grid-template-columns: 130px 1fr; margin: 0; row-gap: 3px; }
+  dt { font-weight: 600; }
+  dd { margin: 0; }
+  .refs { display: grid; grid-template-columns: 1fr 1fr; column-gap: 24px; }
+  .refs p { margin: 0; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Hang Dai<span class="zh">戴航</span></h1>
+    <p class="tagline">Robot Learning · Physically Plausible 4D World Modeling · Real-to-Sim-to-Real</p>
+  </div>
+  <div class="contact">
+    <a href="mailto:daihang@stu.pku.edu.cn">daihang@stu.pku.edu.cn</a><br>
+    <a href="https://daihangpku.github.io/">daihangpku.github.io</a>
+  </div>
+</header>
+
+<h2>Research Interests</h2>
+<p>I aim to build 4D worlds that are <strong>physically plausible, not just visually realistic</strong>, so that robots can learn from them. I pursue this from two directions: reconstructing simulation-ready objects and digital twins from real observations, and generating long-horizon 4D scenes with agentic systems, toward making such worlds a scalable source of training data, simulation, and evaluation for robot learning. Building DyCraft also showed me that current multimodal LLMs are still poor at understanding 4D information from video, a gap I am interested in studying.</p>
+
+<h2>Education</h2>
+<div class="row">
+  <span class="title">Peking University</span><span class="when">Sept. 2023 – June 2027 (expected)</span>
+  <span class="role">B.S. in Information and Computing Science, School of Electronics Engineering and Computer Science</span>
+  <span class="sub">GPA 3.725/4.0</span>
+</div>
+
+<h2>Publications <span style="text-transform:none;letter-spacing:0;font-weight:400;font-size:9.5pt;color:#555">(* equal contribution)</span></h2>
+<div class="pub">
+  <div class="t">DyCraft: An Agentic System for Long-Horizon 4D Scene Generation</div>
+  <div>Jeff Tan*, <strong>Hang Dai*</strong>, Zeqian Long*, Yanzhe Lyu, R. Kenny Jones, Shangzhe Wu, Chen Geng, Jiajun Wu</div>
+  <div><span class="venue">ICLR 2027</span> ·
+    <span class="links"><a href="https://arxiv.org/abs/2610.40754">Paper</a> · <a href="https://dy-craft.github.io/">Project</a> · <a href="https://github.com/jefftan969/dycraft">Code</a></span></div>
+</div>
+<div class="pub">
+  <div class="t">FreeArtGS: Articulated Gaussian Splatting Under Free-moving Scenario</div>
+  <div><strong>Hang Dai*</strong>, Hongwei Fan*, Han Zhang*, Duojin Wu, Jiyao Zhang, Hao Dong</div>
+  <div><span class="venue">IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026</span> ·
+    <span class="links"><a href="https://arxiv.org/pdf/2603.22102">Paper</a> · <a href="https://freeartgs.github.io/">Project</a> · <a href="https://github.com/FreeArtGS/FreeArtGS">Code</a></span></div>
+</div>
+<div class="pub">
+  <div class="t">TwinAligner: Visual-Dynamic Alignment Empowers Physics-aware Real2Sim2Real for Robotic Manipulation</div>
+  <div>Hongwei Fan*, <strong>Hang Dai*</strong>, Jiyao Zhang*, Jinzhou Li, Qiyang Yan, Yujie Zhao, Mingju Gao, Jinghang Wu, Hao Tang, Hao Dong</div>
+  <div><span class="venue">arXiv preprint, 2025</span> ·
+    <span class="links"><a href="https://arxiv.org/pdf/2512.19390">Paper</a> · <a href="https://twin-aligner.github.io/">Project</a> · <a href="https://github.com/TwinAligner/TwinAligner">Code</a></span></div>
+</div>
+
+<h2>Research Experience</h2>
+<div class="row exp">
+  <div class="head"><span class="title">Stanford Vision and Learning Lab (SVL), Stanford University</span><span class="when">Mar. 2026 – Present</span></div>
+  <span class="role">Research Intern · Advisors: <a href="https://chen-geng.com/">Chen Geng</a> and Prof. <a href="https://jiajunwu.com/">Jiajun Wu</a> · Agentic 4D generation and 4D reconstruction</span>
+  <ul>
+    <li><span class="proj">DyCraft: agentic long-horizon 4D scene generation</span> (co-first author, ICLR 2027)
+      <ul>
+        <li><strong>My role:</strong> co-designed the overall system architecture and built several of its core modules.</li>
+        <li>DyCraft extends general coding-agent harnesses (e.g., Codex, Claude Code) with a pose-to-pose workflow: the agent plans a 3D storyboard of key poses, builds and debugs each as a static 3D scene, authors motion between verified states with locomotion, grasping, and simulation tools, and must pass per-frame verifiers for interpenetration, contact, support, and joint limits.</li>
+        <li>On 16 long-horizon tasks (humanoid robots, characters, physical mechanisms), reduced the frame-level penetration rate from 76.5% to 13.3% and the floating rate from 17.8% to 2.8% compared with the same coding agent without our harness; human raters preferred DyCraft over both this agent and the VIGA baseline.</li>
+      </ul>
+    </li>
+  </ul>
+</div>
+<div class="row exp">
+  <div class="head"><span class="title">PKU-AgiBot Lab, Peking University</span><span class="when">July 2024 – Feb. 2026</span></div>
+  <span class="role">Research Intern · Advisor: Prof. <a href="https://zsdonghao.github.io/">Hao Dong</a></span>
+  <ul>
+    <li><span class="proj">FreeArtGS: articulated object reconstruction</span> (co-first author, CVPR 2026)
+      <ul>
+        <li><strong>My role:</strong> led the project end to end, from the initial literature survey and problem formulation to pipeline design and experiments.</li>
+        <li>Formulated the free-moving setting: reconstructing an articulated object from a single monocular RGB-D video under unconstrained capture, without the axis alignment or limited coverage of prior settings.</li>
+        <li>Designed the pipeline: motion-based part segmentation with point-tracking and feature priors, noise-resistant estimation of joint type and axis, and end-to-end 3D Gaussian Splatting optimization of texture, geometry, and joint angles, producing simulation-ready articulated assets.</li>
+      </ul>
+    </li>
+    <li><span class="proj">TwinAligner: physics-aware Real2Sim2Real</span> (co-first author)
+      <ul>
+        <li><strong>My role:</strong> led object dynamic-parameter alignment, matching simulated object dynamics to real robot–object interaction, and real-to-sim scene alignment between the real workspace and its digital twin.</li>
+        <li>TwinAligner couples this dynamic alignment with pixel-level visual alignment (SDF reconstruction and editable 3DGS rendering); the resulting digital twins let policies trained purely in simulation transfer zero-shot to the real world, with high consistency between real and simulated policy performance.</li>
+      </ul>
+    </li>
+    <li>Built 3D asset reconstruction and simulation data-generation pipelines for robot learning.</li>
+  </ul>
+</div>
+
+<h2>Honors &amp; Awards</h2>
+<div class="honors">
+<div class="row">
+  <span class="title">Zhang Naixin Scholarship, Peking University</span><span class="when">2025–2026</span>
+</div>
+<div class="row">
+  <span class="title">Huatai Securities Scholarship, Peking University</span><span class="when">2023–2024</span>
+</div>
+<div class="row">
+  <span class="title">Merit Student Award, Peking University</span><span class="when">2023–2024</span>
+</div>
+</div>
+
+<h2>Skills &amp; Languages</h2>
+<dl>
+  <dt>3D Vision</dt><dd>3D Gaussian Splatting, NeRF, SDF reconstruction, articulated object reconstruction</dd>
+  <dt>Agentic Systems</dt><dd>Harness and tool design for coding agents (Codex, Claude Code); plan–build–verify loops; code-based 3D/4D authoring in Blender</dd>
+  <dt>Robotics</dt><dd>Genesis, Isaac Sim; Franka real-robot experiments; imitation learning and policy training</dd>
+  <dt>Programming</dt><dd>Python, C++</dd>
+  <dt>Languages</dt><dd>Mandarin (native); English (TOEFL 110/120)</dd>
+</dl>
+
+<h2>References</h2>
+<div class="refs">
+  <p><strong>Prof. Jiajun Wu</strong>, Stanford University<br><span class="note">Research advisor at SVL, Mar. 2026 – Present</span></p>
+  <p><strong>Prof. Hao Dong</strong>, Peking University<br><span class="note">Research advisor at PKU-AgiBot Lab, July 2024 – Feb. 2026</span></p>
+</div>
+<p class="note" style="text-align:right;margin-top:6px">Last updated: December 2026</p>
+</body>
+</html>
